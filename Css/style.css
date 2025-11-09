@@ -1,0 +1,201 @@
+body {
+    background-color: #1e202b;
+}
+
+nav {
+    background-color: #1e202b;
+    color: #fff;
+
+}
+
+.navbar {
+    padding-block: 40px;
+}
+
+.navbar-brand {
+    color: #fff;
+}
+
+.navbar-expand-lg .navbar-nav .nav-link {
+    color: #fff;
+    transition: all 200ms;
+}
+
+nav a {
+    font-weight: 700;
+    font-size: small;
+}
+
+nav a p {
+    font-size: 10px;
+}
+
+.i {
+    left: -60%;
+    top: 20%;
+    font-size: 35px;
+    color: rgb(122, 122, 221);
+}
+
+.navbar-expand-lg .navbar-nav .nav-link.active {
+    color: #009ad8;
+    border: 2px solid #009ad8;
+    border-radius: 30px;
+    padding-block: 5px;
+    padding-inline: 20px;
+    margin-right: 20px;
+}
+
+.navbar-expand-lg .navbar-nav .nav-link:hover {
+    color: #009ad8;
+    border: 2px solid #009ad8;
+    border-radius: 30px;
+    padding-block: 5px;
+    padding-inline: 20px;
+
+}
+
+nav ul {
+    font-size: small;
+}
+
+.header {
+    position: relative;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../images/my_back-ground.webp   ");
+    min-height: 350px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+    object-fit: cover;
+}
+
+.header input {
+    background-color: #1e202b;
+    border-radius: 35px;
+    width: 90%;
+    margin-top: 50px;
+    border: none;
+    margin-inline: auto;
+    /* display: block;   */
+    margin-left: 45px;
+    padding: 15px;
+}
+
+.header button {
+    border-radius: 35px;
+    position: absolute;
+    top: 16%;
+    right: 95px;
+    padding-block: 9px;
+    width: 100px;
+}
+
+.second-header {
+    height: 250px;
+    background-color: #14151f;
+}
+
+.second-header .container{
+    top: -90%;
+    left: -50%;
+    right: -50%;
+
+}
+
+.last_div {
+    height: 250px;
+    background-color: #1e202b;
+    position: relative;
+}
+
+.last_div input {
+    margin-left: 65;
+    background-color: #181922;
+    border-radius: 35px;
+    border: none;
+    padding: 15px;
+    width: 55%;
+    padding-block: 15px;
+    padding-inline: 15px;
+    margin-top: 70px;
+}
+
+.last_div button {
+    border-radius: 35px;
+    position: absolute;
+    top: 30%;
+    left: 45%;
+    padding-block: 9px;
+    width: 100px;
+
+}
+
+.icons_div {
+    top: 25%;
+    right: 10%;
+}
+
+.div1,
+.div2,
+.div3,
+.div4 {
+    width: 50px;
+    height: 50px;
+    background-color: black;
+    color: #009ad8;
+    border-radius: 50%;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    transition: background-color 250ms, color 250ms;
+}
+
+.div1 i,
+.div2 i,
+.div3 i,
+.div4 i {
+    font-size: 20px;
+}
+
+.div1:hover,
+.div2:hover,
+.div3:hover,
+.div4:hover {
+    background-color: #009ad8;
+    color: #fff;
+    cursor: pointer;
+}
+
+
+.top_today {
+    background-color: #1c1d27;
+    padding-top: 10px;
+}
+
+.bottom_today {
+    background-color: #1e202b;
+}
+
+.top_today2 {
+    background-color: #181922;
+    padding-top: 10px;
+}
+
+.bottom_today2 {
+    background-color: #1e202b;
+}
+
+.bottom_today img {
+    width: 10%;
+}
+
+
+
+.c{
+    padding-bottom: 90px;
+}
+
+.b{
+    margin-top: 0;
+}

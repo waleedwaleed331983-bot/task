@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+    <link rel="stylesheet" href="Css/all.min.css">
+    <link rel="stylesheet" href="Css/bootstrap.min.css">
+    <link rel="stylesheet" href="Css/style.css">
+</head>
+
+<body>
+
+
+    <nav class="navbar navbar-expand-lg d-flex align-items-center navbar">
+        <div class="container">
+            <a class="navbar-brand position-relative" href="#">
+                <i class="fa-solid fa-cloud position-absolute i"></i>
+                Weather
+                <p>tagline goes here</p>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 ">
+                    <li class="nav-item ">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item me-5">
+                        <a class="nav-link" href="#">News</a>
+                    </li>
+                    <li class="nav-item me-5">
+                        <a class="nav-link" href="#">Live Camers</a>
+                    </li>
+                    <li class="nav-item me-5">
+                        <a class="nav-link" href="#">Photos</a>
+                    </li>
+                    <li class="nav-item me-5">
+                        <a class="nav-link" href="#">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="header">
+        <input type="search" id="search" placeholder="Find Your Location ...">
+        <button class="btn btn-primary" id="button">Find</button>
+    </div>
+    <div class="second-header  position-relative">
+        <div class="container position-absolute">
+            <div class="row gx-0">
+                <div class="col-md-4" id="my_first">
+                    <div class="top_today text-secondary d-flex pt-2 ">
+                        <h6>Thursday</h6>
+                        <h6 class="ms-auto">30October</h6>
+                    </div>
+                    <div class="bottom_today b p">
+                        <h3 class="text-white pt-3 mb-1">Cairo</h3>
+                        <p class="fa-6x fw-bold text-white mb-3" id="my">22.0&#176C</p>
+
+                        <img src="images/my_cloud.webp" class="w-25" alt="">
+                        <p class="text-primary mb-3">Partly cloudy</p>
+                        <div class="for_icons text-secondary">
+                            <i class="fa-solid fa-umbrella"></i>
+                            <span class="me-3">20%</span>
+                            <i class="fa-solid fa-wind"></i>
+                            <span class="me-3">18km/h</span>
+                            <i class="fa-solid fa-compass"></i>
+                            <span>East</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div
+                        class="top_today2 text-secondary text-center d-flex align-items-center justify-content-center ">
+                        <h6>Thursday</h6>
+                    </div>
+                    <div class="bottom_today2 text-center c">
+                        <i class="fa-solid fa-sun mt-5 mb-5 fa-2x " style="color: #FFD43B;"></i>
+                        <h3 class="text-white">31&#176C</h3>
+                        <h6 class="text-secondary">19.9&#176C</h6>
+                        <p class="text-primary mt-5">Sunny</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="top_today text-secondary text-center d-flex align-items-center justify-content-center ">
+                        <h6>Friday</h6>
+                    </div>
+                    <div class="bottom_today text-center c">
+                        <img src="images/my_cloud-sunny.webp" class="mt-5 mb-4" alt="">
+                        <h3 class="text-white mt-3 mb-3">31.2&#176C</h3>
+                        <h6 class="text-secondary">20.2&#176C</h6>
+                        <p class="text-primary mt-5">Partly Cloudy</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="last_div position-relative">
+            <input type="email" placeholder="Enter your email to subscribe ...">
+            <button class="btn btn-primary">Subscribe</button>
+
+            <div class="icons_div d-flex position-absolute">
+                <div class="div1 me-2">
+                    <i class="fa-brands fa-facebook-f "></i>
+                </div>
+                <div class="div2 me-2">
+                    <i class="fa-brands fa-twitter"></i>
+                </div>
+                <div class="div3 me-2">
+                    <i class="fa-brands fa-google-plus-g"></i>
+                </div>
+                <div class="div4 me-2">
+                    <i class="fa-brands fa-pinterest-p"></i>
+                </div>
+            </div>
+            <p class="mt-4 text-white">Copyright 2014 Company name. Designed by Themezy. All rights reserved</p>
+        </div>
+
+    </div>
+    <script src="JS/bootstrap.bundle.min.js"></script>
+    <script src="JS/index.js"></script>
+</body>
+
+</html>
